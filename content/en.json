@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "careers": "Careers"
+  },
+  "home": {
+    "title": "Klinik Pergigian Suhaila",
+    "subtitle": "Your Trusted Dental Care Partner",
+    "description": "Professional dental services in Denai Alam"
+  }
+}

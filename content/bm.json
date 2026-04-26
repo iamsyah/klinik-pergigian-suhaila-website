@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "Halaman Utama",
+    "about": "Tentang Kami",
+    "services": "Layanan",
+    "contact": "Hubungi Kami",
+    "careers": "Karir"
+  },
+  "home": {
+    "title": "Klinik Pergigian Suhaila",
+    "subtitle": "Mitra Kesehatan Gigi Terpercaya Anda",
+    "description": "Layanan gigi profesional di Denai Alam"
+  }
+}
